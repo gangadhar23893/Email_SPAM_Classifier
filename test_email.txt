@@ -1,0 +1,59 @@
+1️⃣ Lottery Scam
+Subject: Congratulations! You Won $1,000,000
+Body:
+Dear User,
+Your email ID has been selected as the lucky winner of our international lottery.
+Click the link below to claim your prize within 24 hours.
+[Claim Now]
+2️⃣ Phishing Bank Alert
+Subject: Important Security Update – Action Required
+Body:
+Dear Customer,
+We detected unusual activity in your bank account.
+Please verify your account immediately to avoid suspension: [Fake Bank Link].
+Failure to act will result in account closure.
+3️⃣ Fake Job Offer
+Subject: Work From Home – Earn $500 Daily
+Body:
+Hello,
+We have an urgent opening for a data-entry job.
+No experience required. Just send your details and start earning $500 per day!
+4️⃣ Investment Scam
+Subject: Double Your Money in 7 Days!
+Body:
+Get guaranteed returns of 200% in just one week.
+Limited-time offer. Invest now to secure your financial future.
+5️⃣ Suspicious Gift Card Email
+Subject: FREE Amazon Gift Card Inside 🎁
+Body:
+Congratulations! You have been selected to receive a free $100 Amazon gift card.
+Click here to claim before it expires today!
+📧 Not Spam (Ham) Email Examples
+1️⃣ Work Update
+Subject: Meeting Notes from Today’s Call
+Body:
+Hi Team,
+Attached are the meeting notes and action items from today’s project call.
+Let’s review them in tomorrow’s standup.
+2️⃣ Personal Message
+Subject: Weekend Plans
+Body:
+Hey,
+Are you free this Saturday?
+Let’s catch up at our usual coffee place around 4 PM.
+3️⃣ Online Order Confirmation
+Subject: Your Order #45678 Has Shipped
+Body:
+Dear Gangadhar,
+Your order for “Noise Cancelling Headphones” has been shipped and will arrive by Friday.
+Track your package here.
+4️⃣ School/College Email
+Subject: Assignment Submission Reminder
+Body:
+Hello Students,
+Please submit your Machine Learning assignment by Monday 5 PM on the portal.
+5️⃣ Friendly Work Email
+Subject: Lunch Tomorrow?
+Body:
+Hi,
+Do you want to join me and the team for lunch tomorrow at the canteen around noon?
